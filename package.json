@@ -4,7 +4,8 @@
   "description": "SHADDAI Games — a neon arcade of agent-driven sports & action games with a scalable skill→ability engine.",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --test"
   },
   "engines": {
     "node": ">=18"
